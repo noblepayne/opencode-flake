@@ -6,7 +6,7 @@
   baseline ? false,
 }: let
   # npm dist-tag "latest" on @opencode scope — v2 stable line
-  version = "2.6.7";
+  version = "2.7.0";
   # Per-platform npm packages that contain the actual binary.
   # Default stripRoot=true strips the top-level "package/" directory added by
   # npm during packaging, leaving just bin/opencode — standard nixpkgs convention.
@@ -18,8 +18,8 @@
     url = "https://registry.npmjs.org/@opencode/${baseName}/-/${baseName}-${version}.tgz";
     hash =
       if baseline
-      then "sha256-6zHCNp6MzngxNTA9LZWvPvbAFBvoTAME+eFjp5pBO18="
-      else "sha256-1KvSsCHK+tIlGtOks71Na3zm8RCa4eqiqqMUXKokCuQ=";
+      then "sha256-x28JUw7Vxe6DrR1TxgrFI8V0q0EmGGmHPHZKhwOtQls="
+      else "sha256-8JWsqyB0no6k8ToiW/jKiyhlAZfrzJpgIu5zOKkhZBw=";
   };
   needsPatchelf = stdenv.hostPlatform.isLinux;
 in
